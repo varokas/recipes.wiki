@@ -3,6 +3,8 @@ These are, from my experiment, the best way to make caramel.
 ### Prep
 * A very large bowl of water to cool saucepan's bottom (stop cooking)
 
+* 150g sugar is for 6 ramkins
+
 ### Steps
 1. heat sugar with table spoon of water (medium-high). No need to stir
 2. wait for the sugar to melt. It usually starts from the center. Stir the solid sugar into the melted part.
