@@ -4,6 +4,10 @@ Desserts
 * [[Matcha Cheesecake]]
 * [[Creme Caramel]]
 
+Drinks
+------
+* [[Thai Iced Tea]]
+
 Misc
 ----
 * [[Conversions]]
