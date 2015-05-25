@@ -16,3 +16,5 @@ These are, from my experiment, the best way to make caramel.
 ### Notes
 * to clean the pot, put in lots of water and bring boil
 * don't ever try to sample caramel during or right after cooking. The 186 C burnt is not fun.
+
+![](https://raw.githubusercontent.com/varokas/recipes/master/images/caramel.jpg)
