@@ -1,7 +1,7 @@
 Desserts
 --------
 * [[Soft Japanese Cheesecake]]
-* [[Matcha Cheesecake]]
+* [[Matcha Cheesecake with Orero Crust]]
 * [[Creme Caramel]]
 
 Drinks
